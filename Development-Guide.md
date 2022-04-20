@@ -61,7 +61,7 @@ python_grade_result(
 print(
     python_grade_learnr(label = "dan-python-test", solution_code = "3 + 3", user_code = "3 + 3", check_code = check_code)
 )
-# 
+# {'message': "That's a first-class answer! You wrote the add!", 'correct': True, 'type': 'success', 'location': 'append'}
 ```
 
 # Development of the R `pygradethis`
