@@ -5,7 +5,7 @@ For development work on `pygradethis` you will need to install the following lib
 - [poetry](https://python-poetry.org/docs/#installation) for ease of developing the package
 - [pyenv](https://github.com/pyenv/pyenv#installation) to better manage the python versions your system is using (optional)
 
-We use `poetry` to install dependencies for `pygradethis`, build and install the package, and publish the package on [pypi](https://pypi.org) `poetry` is also used to easily spawn/enter a virtual environment to work in for the package. 
+We use `poetry` to install dependencies for `pygradethis`, build and install the package, and publish the package on [pypi](https://pypi.org). Currently, `poetry` is not used to spawn/enter a virtual environment since we didn't find it reliable in managing environments. 
 
 # Environment Setup
 
