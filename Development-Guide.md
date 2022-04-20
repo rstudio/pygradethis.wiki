@@ -26,10 +26,10 @@ source ~/.virtualenvs/pygradethis_env/bin/activate
 You should see something like this on the console:
 
 ```
-(pygradethis) nischal@Nischals-MacBook-Pro-2 python %
+(pygradethis_env) nischal@Nischals-MacBook-Pro-2 python %
 ```
 
-# Local installation
+## Local installation
 
 Once inside our `pygradethis_env` virtual environment, we can now make use of `poetry` to install our dependencies and the package with:
 
@@ -40,6 +40,29 @@ poetry install
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
 
 > Note: `poetry install` is equivalent to `pip -e install .` where any changes you save to the files within `pygradethis` will automatically install the new version locally.
+
+## Using the Python `pygradethis`
+
+Now you can run the `python/demo/pyscript.py` which contains the following code:
+
+```python
+from pygradethis.python_grade_learnr import python_grade_learnr
+
+check_code = (
+"""
+python_grade_result(
+    python_pass_if(6, 'You wrote the add!'),
+    python_fail_if(None, 'Oops!'),
+    user_result = 6
+)
+"""
+)
+
+print(
+    python_grade_learnr(label = "dan-python-test", solution_code = "3 + 3", user_code = "3 + 3", check_code = check_code)
+)
+# 
+```
 
 # Development of the R `pygradethis`
 
@@ -63,7 +86,7 @@ When we want to test that the R wrapper package works, open up an R session with
 reticulate::use_virtualenv("~/.virtualenvs/pygradethis")
 ```
 
-Now, we can test our wrapper package with this sample code:
+Now, we can test our wrapper package with this sample code (`R/demo/rscript.R`):
 
 ```R
 library(pygradethis)
