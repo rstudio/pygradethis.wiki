@@ -7,21 +7,90 @@ For development work on `pygradethis` you will need to install the following lib
 
 We use `poetry` to install dependencies for `pygradethis`, build and install the package, and publish the package on [pypi](https://pypi.org) `poetry` is also used to easily spawn/enter a virtual environment to work in for the package. 
 
-# Setup
+# Environment Setup
 
-First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it pygradethis and place it in the home folder to keep things simple:
+First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis_env` and place it in the home folder to keep things simple. Execute this on the terminal:
 
 ```bash
-python3 -m venv ~/.virtualenvs/pygradethis
+python3 -m venv ~/.virtualenvs/pygradethis_env
 ```
 
 > More on virtual environments and the `venv` command [here](https://docs.python.org/3/library/venv.html)
 
-With the virtual environment setup, we have one more setup before we can use `poetry shell` that is important. The `poetry` framework can be configured in many ways, one of which involves setting a default virtual env path with:
+With the virtual environment setup, we can now activate it with:
 
 ```bash
-poetry config virtualenvs.path "~/.virtualenvs/pygradethis"
+source ~/.virtualenvs/pygradethis_env/bin/activate
 ```
 
-This allows us to run `poetry shell` command to enter a virtual environment on `~/.virtualenvs/pygradethis`.
+You should see something like this on the console:
+
+```
+(pygradethis) nischal@Nischals-MacBook-Pro-2 python %
+```
+
+# Local installation
+
+Once inside our `pygradethis_env` virtual environment, we can now make use of `poetry` to install our dependencies and the package with:
+
+```bash
+poetry install
+```
+
+Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
+
+> Note: `poetry install` is equivalent to `pip -e install .` where any changes you save to the files within `pygradethis` will automatically install the new version locally.
+
+# Development of the R `pygradethis`
+
+We also have an R package called `pygradethis` which wraps the Python library and exposes the entry function `exercise_checker` used to grade in [learnr](https://rstudio.github.io/learnr/).
+
+## Building the package
+
+When we want to test whether the R `pygradethis` can be loaded and used, it's important we build the package within the `pygradethis_env` because this is where our Python library lives.
+
+To do so, we have created a `Makefile` with a command to install the R Package:
+
+```bash
+make install
+```
+
+## Using R `pygradethis`
+
+When we want to test that the R wrapper package works, open up an R session within our `pygradethis_env` environment. Then, you need to first tell R to use our environment via [`{reticulate}`](https://rstudio.github.io/reticulate/index.html):
+
+```R
+reticulate::use_virtualenv("~/.virtualenvs/pygradethis")
+```
+
+Now, we can test our wrapper package with this sample code:
+
+```R
+library(pygradethis)
+exercise_checker(
+    label = "python-test",
+    solution_code = "3",
+    user_code = "3",
+    check_code = 'python_grade_result(
+    python_pass_if(3, "You wrote the add!"),
+    python_fail_if(None, ""),
+    user_result = 3
+  )'
+)
+#> $message
+#> [1] "Excellent! You wrote the add!"
+#> 
+#> $correct
+#> [1] TRUE
+#> 
+#> $type
+#> [1] "success"
+#> 
+#> $location
+#> [1] "append"
+#> 
+#> attr(,"class")
+#> [1] "gradethis_graded"
+```
+
 
