@@ -34,7 +34,7 @@ You should see something like this on the console:
 Once inside our `pygradethis_env` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
 
 ```bash
-pip install -e .
+make install
 ```
 
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
