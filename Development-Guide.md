@@ -2,10 +2,10 @@
 
 For development work on `pygradethis` you will need to install the following libraries:
 
-- [poetry](https://python-poetry.org/docs/#installation) for ease of developing the package
+- [pip](https://pip.pypa.io/en/stable/) for installing the package, its dependencies, and dev dependencies
 - [pyenv](https://github.com/pyenv/pyenv#installation) to better manage the python versions your system is using (optional)
 
-We use `poetry` to install dependencies for `pygradethis`, build and install the package, and publish the package on [pypi](https://pypi.org). Currently, `poetry` is not used to spawn/enter a virtual environment since we didn't find it reliable in managing environments. 
+We use `pip` to install dependencies for `pygradethis` and have provided a `Makefile` that provides higher level commands to automate the low-level manual commands in Python to build/package/generate documentation.
 
 # Environment Setup
 
@@ -31,15 +31,13 @@ You should see something like this on the console:
 
 ## Local installation
 
-Once inside our `pygradethis_env` virtual environment, we can now make use of `poetry` to install our dependencies and the package with:
+Once inside our `pygradethis_env` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
 
 ```bash
-poetry install
+pip install -e .
 ```
 
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
-
-> Note: `poetry install` is equivalent to `pip -e install .` where any changes you save to the files within `pygradethis` will automatically install the new version locally.
 
 ## Using the Python `pygradethis`
 
