@@ -29,7 +29,7 @@ You should see something like this on the console:
 (pygradethis_env) nischal@Nischals-MacBook-Pro-2 python %
 ```
 
-## Local installation
+# Local installation
 
 Once inside our `pygradethis_env` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
 
