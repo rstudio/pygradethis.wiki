@@ -12,7 +12,7 @@ We use `pip` to install dependencies for `pygradethis` and have provided a `Make
 First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis_env` and place it in the home folder to keep things simple. Execute this on the terminal:
 
 ```bash
-python3 -m venv ~/.virtualenvs/pygradethis_env
+python3 -m venv ~/.venvs/pygradethis_env
 ```
 
 > More on virtual environments and the `venv` command [here](https://docs.python.org/3/library/venv.html)
@@ -20,7 +20,7 @@ python3 -m venv ~/.virtualenvs/pygradethis_env
 With the virtual environment setup, we can now activate it with:
 
 ```bash
-source ~/.virtualenvs/pygradethis_env/bin/activate
+source ~/.venvs/pygradethis_env/bin/activate
 ```
 
 You should see something like this on the console:
