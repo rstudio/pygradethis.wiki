@@ -62,11 +62,11 @@ print(
 # {'message': "That's a first-class answer! You wrote the add!", 'correct': True, 'type': 'success', 'location': 'append'}
 ```
 
-# Development of the R `pygradethis`
+## Development of the R `pygradethis`
 
 We also have an R package called `pygradethis` which wraps the Python library and exposes the entry function `exercise_checker` used to grade in [learnr](https://rstudio.github.io/learnr/).
 
-## Building the package
+### Building the package
 
 When we want to test whether the R `pygradethis` can be loaded and used, it's important we build the package within the `pygradethis_env` because this is where our Python library lives.
 
@@ -76,7 +76,7 @@ To do so, we have created a `Makefile` with a command to install the R Package:
 make install
 ```
 
-## Using R `pygradethis`
+### Using R `pygradethis`
 
 When we want to test that the R wrapper package works, open up an R session within our `pygradethis_env` environment. Then, you need to first tell R to use our environment via [`{reticulate}`](https://rstudio.github.io/reticulate/index.html):
 
