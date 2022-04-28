@@ -2,6 +2,8 @@
 
 For development work on `pygradethis` you will need to install the following libraries:
 
+- [python](https://www.python.org/downloads/) for the Python side
+- [R](https://www.r-project.org) for the R side
 - [pip](https://pip.pypa.io/en/stable/) for installing the package, its dependencies, and dev dependencies
 - [pyenv](https://github.com/pyenv/pyenv#installation) to better manage the python versions your system is using (optional)
 
