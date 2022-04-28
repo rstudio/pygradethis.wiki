@@ -41,7 +41,7 @@ Now, the `pygradethis` library is installed in the `pygradethis_env` virtual env
 
 ## Using the Python `pygradethis`
 
-Now you can run the `python/demo/pyscript.py` which contains the following code:
+Now you can run the `python python/demo/pyscript.py` which contains the following code:
 
 ```python
 from pygradethis.python_grade_learnr import python_grade_learnr
