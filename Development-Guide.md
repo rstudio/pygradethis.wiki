@@ -29,7 +29,9 @@ You should see something like this on the console:
 (pygradethis_env) nischal@Nischals-MacBook-Pro-2 python %
 ```
 
-# Local installation
+# Development of Python `pygradethis`
+
+## Installation
 
 Once inside our `pygradethis_env` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
 
@@ -39,9 +41,9 @@ make install
 
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
 
-## Using the Python `pygradethis`
+## Usage
 
-Now you can run the `python python/demo/pyscript.py` which contains the following code:
+You can run the `python python/demo/pyscript.py` which contains the following code:
 
 ```python
 from pygradethis.python_grade_learnr import python_grade_learnr
@@ -62,11 +64,11 @@ print(
 # {'message': "That's a first-class answer! You wrote the add!", 'correct': True, 'type': 'success', 'location': 'append'}
 ```
 
-## Development of the R `pygradethis`
+# Development of the R `pygradethis`
 
 We also have an R package called `pygradethis` which wraps the Python library and exposes the entry function `exercise_checker` used to grade in [learnr](https://rstudio.github.io/learnr/).
 
-### Building the package
+## Installation
 
 When we want to test whether the R `pygradethis` can be loaded and used, it's important we build the package within the `pygradethis_env` because this is where our Python library lives.
 
@@ -76,7 +78,7 @@ To do so, we have created a `Makefile` with a command to install the R Package:
 make install
 ```
 
-### Using R `pygradethis`
+## Usage
 
 When we want to test that the R wrapper package works, open up an R session within our `pygradethis_env` environment. Then, you need to first tell R to use our environment via [`{reticulate}`](https://rstudio.github.io/reticulate/index.html):
 
