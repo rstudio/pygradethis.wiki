@@ -1,6 +1,6 @@
 # Dependencies
 
-For development work on `pygradethis` you will need to install the following libraries:
+For development work on `pygradethis` you will need to install the following:
 
 - [python](https://www.python.org/downloads/) for the Python side
 - [R](https://www.r-project.org) for the R side
