@@ -11,6 +11,15 @@ For Python, although there are higher level frameworks for development of Python
 
 We also make use of a `Makefile` for both the Python and R side that provides higher level commands to automate the low-level manual commands in Python/R to build/package/generate documentation.
 
+# IDE
+
+We prefer using VSCode for development since there is good Python support, and now pretty good [R support](https://github.com/REditorSupport/vscode-R#readme) so we can stay in one place. 
+
+You will need to install the following extensions:
+
+- [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) for Python support which includes [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) for static type checking.
+- [R extension](https://marketplace.visualstudio.com/items?itemName=Ikuyadeu.r) for R support 
+
 # Environment Setup
 
 First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis_env` and place it in the home folder to keep things simple. Execute this on the terminal:
