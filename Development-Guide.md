@@ -7,7 +7,9 @@ For development work on `pygradethis` you will need to install the following:
 - [pip](https://pip.pypa.io/en/stable/) for installing the package, its dependencies, and dev dependencies
 - [pyenv](https://github.com/pyenv/pyenv#installation) to better manage the python versions your system is using (optional)
 
-We use `pip` to install dependencies for `pygradethis` and have provided a `Makefile` that provides higher level commands to automate the low-level manual commands in Python to build/package/generate documentation.
+For Python, although there are higher level frameworks for development of Python packages, we make use of a simpler setup recommended by [PyPA (Python Package Authority)](https://www.pypa.io/en/latest/) using `setup.py`/`setup.cfg`/`pyproject.toml` configuration files. If you use a framework like `poetry`, things may not work properly so we recommend using our setup and workflow.
+
+We also make use of a `Makefile` for both the Python and R side that provides higher level commands to automate the low-level manual commands in Python/R to build/package/generate documentation.
 
 # Environment Setup
 
