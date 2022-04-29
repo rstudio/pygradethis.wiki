@@ -42,6 +42,19 @@ You should see something like this on the console:
 (pygradethis_env) nischal@Nischals-MacBook-Pro-2 python %
 ```
 
+### Optional
+
+You can add this function to your `*rc` file:
+
+```bash
+pya() {
+  echo "Activating pyenv: ~/.venvs/$1"
+  source ~/.venvs/$1/bin/activate
+}
+```
+
+If you know the name of your venv, you can then directly activate it with `pya pygradethis_env`
+
 # Development of Python `pygradethis`
 
 ## Installation
