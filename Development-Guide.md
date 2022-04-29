@@ -13,7 +13,7 @@ We also make use of a `Makefile` for both the Python and R side that provides hi
 
 # IDE
 
-We prefer using VSCode for development since there is good Python support, and now pretty good [R support](https://github.com/REditorSupport/vscode-R#readme) so we can stay in one place. 
+We prefer using [VSCode](https://code.visualstudio.com/download) for development since there is good Python support, and now pretty good [R support](https://github.com/REditorSupport/vscode-R#readme) so we can stay in one place. 
 
 You will need to install the following extensions:
 
