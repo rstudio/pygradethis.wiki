@@ -96,7 +96,7 @@ make install
 When we want to test that the R wrapper package works, open up an R session within our `pygradethis_env` environment. Then, you need to first tell R to use our environment via [`{reticulate}`](https://rstudio.github.io/reticulate/index.html):
 
 ```R
-reticulate::use_virtualenv("~/.venvs/pygradethis")
+reticulate::use_virtualenv("~/.venvs/pygradethis_env")
 ```
 
 Now, we can test our wrapper package with this sample code (`R/demo/rscript.R`):
