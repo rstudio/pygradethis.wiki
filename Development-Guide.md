@@ -9,7 +9,7 @@ For development work on `pygradethis` you will need to install the following:
 
 For Python, although there are higher level frameworks for development of Python packages, we make use of a simpler setup recommended by [PyPA (Python Package Authority)](https://www.pypa.io/en/latest/) using `setup.py`/`setup.cfg`/`pyproject.toml` configuration files. If you use a framework like `poetry`, things may not work properly so we recommend using our setup and workflow.
 
-We also make use of a `Makefile` for both the Python and R side that provides higher level commands to automate the low-level manual commands in Python/R to build/package/generate documentation.
+We also make use of a `Makefile` for both the Python and R side that provides higher level commands to automate the low-level manual commands in Python/R.
 
 # IDE
 
@@ -96,14 +96,14 @@ make install
 When we want to test that the R wrapper package works, open up an R session within our `pygradethis_env` environment. Then, you need to first tell R to use our environment via [`{reticulate}`](https://rstudio.github.io/reticulate/index.html):
 
 ```R
-reticulate::use_virtualenv("~/.virtualenvs/pygradethis")
+reticulate::use_virtualenv("~/.venvs/pygradethis")
 ```
 
 Now, we can test our wrapper package with this sample code (`R/demo/rscript.R`):
 
 ```R
 library(pygradethis)
-exercise_checker(
+pygradethis::exercise_checker(
     label = "python-test",
     solution_code = "3",
     user_code = "3",
