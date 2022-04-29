@@ -77,6 +77,20 @@ print(
 # {'message': "That's a first-class answer! You wrote the add!", 'correct': True, 'type': 'success', 'location': 'append'}
 ```
 
+## Debugging in VSCode
+
+To debug issues with `pygradethis`, write a simple Python script like the one above, and add breakpoints to it using the VSCode [Python debugger](https://code.visualstudio.com/docs/python/debugging).
+
+**A very important step** is to choose the right Python to use for the debugger. You can do so by clicking on the Python on the very bottom right of the IDE:
+
+<img width="231" alt="Screen Shot 2022-04-29 at 12 34 03 PM" src="https://user-images.githubusercontent.com/9612286/165986296-3c5d9c88-e297-44ac-8e94-9b21db4e3d74.png">
+
+Then, you can add the path to the `~/.venv/pygradethis_env` or if it's already in the list select it:
+
+<img width="599" alt="Screen Shot 2022-04-29 at 12 34 36 PM" src="https://user-images.githubusercontent.com/9612286/165986398-4a3e524d-93cd-42af-8b1e-645106fa3670.png">
+
+After that you should be set to add breakpoints in the codebase, and the `pyscript.py` script to trace and step through.
+
 # Development of the R `pygradethis`
 
 We also have an R package called `pygradethis` which wraps the Python library and exposes the entry function `exercise_checker` used to grade in [learnr](https://rstudio.github.io/learnr/).
