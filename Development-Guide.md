@@ -65,7 +65,26 @@ Once inside our `pygradethis_env` virtual environment, we can now make use of `p
 make install
 ```
 
-Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment.
+You also need to install extra development dependencies found in `/python/setup.cfg`:
+
+```
+[options.extras_require]
+dev =
+    pytest
+    pytest-cov
+    sphinx
+    sphinx-autodoc-typehints
+    myst-parser
+    sphinx-book-theme
+```
+
+We use these dependencies for testing and documentation generation. Install them with:
+
+```bash
+make install-dev
+```
+
+Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment as well as the dev dependencies.
 
 ## Usage
 
