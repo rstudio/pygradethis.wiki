@@ -2,10 +2,8 @@
 
 For development work on `pygradethis` you will need to install the following:
 
-- [python](https://www.python.org/downloads/) for the Python side
+- [python using pyenv](https://github.com/pyenv/pyenv#installation) for the Python side + manage python versions
 - [R](https://www.r-project.org) for the R side
-- [pip](https://pip.pypa.io/en/stable/) for installing the package, its dependencies, and dev dependencies
-- [pyenv](https://github.com/pyenv/pyenv#installation) to better manage the python versions your system is using (optional)
 
 For Python, although there are higher level frameworks for development of Python packages, we make use of a simpler setup recommended by [PyPA (Python Package Authority)](https://www.pypa.io/en/latest/) using `setup.py`/`setup.cfg`/`pyproject.toml` configuration files. If you use a framework like `poetry`, things may not work properly so we recommend using our setup and workflow.
 
@@ -22,44 +20,56 @@ You will need to install the following extensions:
 
 # Environment Setup
 
-First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis_env` and place it in the home folder to keep things simple. Execute this on the terminal:
+## Python Version
 
 ```bash
-python3 -m venv ~/.venvs/pygradethis_env
+pyenv install 3.10.3
 ```
 
-> More on virtual environments and the `venv` command [here](https://docs.python.org/3/library/venv.html)
+Do not use your system python by defualt
+
+```bash
+pyenv versions # to see what pythons you have installed
+```
+
+Change your defualt python version
+
+```bash
+pyenv global 3.10.3
+```
+
+## Virtual Environment 
+
+First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis` and place it in the home folder to keep things simple. Execute this on the terminal:
+
+```bash
+pyenv virtualenv 3.10.3 pygradethis
+```
 
 With the virtual environment setup, we can now activate it with:
 
 ```bash
-source ~/.venvs/pygradethis_env/bin/activate
+pyenv shell pygradethis
 ```
 
 You should see something like this on the console:
 
 ```
-(pygradethis_env) nischal@Nischals-MacBook-Pro-2 python %
+(pygradethis) nischal@Nischals-MacBook-Pro-2 python %
 ```
 
-### Optional
-
-You can add this function to your `*rc` file:
+- You can also auto load the pyenv-virutualenv enviroment when you `cd` into the repo, e.g.,
 
 ```bash
-pya() {
-  echo "Activating pyenv: ~/.venvs/$1"
-  source ~/.venvs/$1/bin/activate
-}
+cd ~/git/rstudio/pygradethis
+pyenv local pygradethis # will create a .python-verison file
 ```
-
-If you know the name of your venv, you can then directly activate it with `pya pygradethis_env`
 
 # Development of Python `pygradethis`
 
 ## Installation
 
-Once inside our `pygradethis_env` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
+Once inside our `pygradethis` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
 
 ```bash
 make install
