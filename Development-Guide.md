@@ -39,8 +39,10 @@ pyenv global 3.10.3
 ```
 
 ## Virtual Environment 
+First, install a pyenv plugin called ```pyenv-virtualenv```, [found here](https://github.com/pyenv/pyenv-virtualenv)
 
-First, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis` and place it in the home folder to keep things simple. Execute this on the terminal:
+
+Then, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis` and place it in the home folder to keep things simple. Execute this on the terminal:
 
 ```bash
 pyenv virtualenv 3.10.3 pygradethis
