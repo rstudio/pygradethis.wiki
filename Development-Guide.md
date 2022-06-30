@@ -96,6 +96,12 @@ make install-dev
 
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment as well as the dev dependencies.
 
+If everything has been installed properly, you can run tests inside the `/python` directory with:
+
+```bash
+make test
+```
+
 ## Usage
 
 You can run the `python python/demo/pyscript.py` which contains the following code:
@@ -145,6 +151,12 @@ To do so, we have created a `Makefile` with a command to install the R Package:
 
 ```bash
 make install
+```
+
+If everything has been installed properly, you can run tests inside the top `/R` directory with:
+
+```bash
+make test
 ```
 
 ## Usage
