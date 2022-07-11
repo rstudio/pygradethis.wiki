@@ -71,13 +71,20 @@ pyenv local pygradethis # will create a .python-verison file
 
 ## Installation
 
-Once inside our `pygradethis` virtual environment, we can now make use of `pip` to install our dependencies and the package with:
+Once inside our `pygradethis` virtual environment, we can now make use of `pip` to install our core dependencies with:
 
 ```bash
 make install
 ```
 
-You also need to install extra development dependencies found in `/python/setup.cfg`:
+You also need to install extra development and content-related dependencies with:
+
+```
+make install-dev
+make install-extra
+```
+
+found in `/python/setup.cfg`:
 
 ```
 [options.extras_require]
@@ -88,12 +95,8 @@ dev =
     sphinx-autodoc-typehints
     myst-parser
     sphinx-book-theme
-```
-
-We use these dependencies for testing and documentation generation. Install them with:
-
-```bash
-make install-dev
+extras =
+    pandas
 ```
 
 Now, the `pygradethis` library is installed in the `pygradethis_env` virtual environment as well as the dev dependencies.
