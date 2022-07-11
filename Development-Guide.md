@@ -23,7 +23,7 @@ You will need to install the following extensions:
 ## Python Version
 
 ```bash
-pyenv install 3.10.3
+env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.10.3
 ```
 
 Do not use your system python by defualt
