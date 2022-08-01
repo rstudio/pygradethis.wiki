@@ -81,7 +81,7 @@ You also need to install extra development and content-related dependencies with
 
 ```
 make install-dev
-make install-extra
+make install-extras
 ```
 
 found in `/python/setup.cfg`:
