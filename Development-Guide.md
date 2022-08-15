@@ -28,11 +28,7 @@ First, we need a tool called [`pyenv`](https://github.com/pyenv/pyenv):
 brew install pyenv
 ```
 
-Then make sure to add the following environment variables for your particular shell:
-
-```
-https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv
-```
+Then make sure to [add](https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv) the following environment variables for your particular shell.
 
 ```bash
 env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.10.3
