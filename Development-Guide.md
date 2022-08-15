@@ -65,7 +65,7 @@ pyenv shell pygradethis
 You should see something like this on the console:
 
 ```
-(pygradethis) nischal@Nischals-MacBook-Pro-2 python %
+(pygradethis) nischal@Nischals-MacBook-Pro-2 %
 ```
 
 - You can also auto load the pyenv-virutualenv enviroment when you `cd` into the repo, e.g.,
