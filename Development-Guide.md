@@ -22,11 +22,23 @@ You will need to install the following extensions:
 
 ## Python Version
 
+First, we need a tool called [`pyenv`](https://github.com/pyenv/pyenv):
+
+```
+brew install pyenv
+```
+
+Then make sure to add the following environment variables for your particular shell:
+
+```
+https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv
+```
+
 ```bash
 env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.10.3
 ```
 
-Do not use your system python by defualt
+Do not use your system python by default
 
 ```bash
 pyenv versions # to see what pythons you have installed
@@ -41,7 +53,6 @@ pyenv global 3.10.3
 ## Virtual Environment
  
 First, install a pyenv plugin called ```pyenv-virtualenv```, [found here](https://github.com/pyenv/pyenv-virtualenv)
-
 
 Then, setup a virtual environment so for having an isolated Python environment for developing the package, we'll call it `pygradethis` and place it in the home folder to keep things simple. Execute this on the terminal:
 
