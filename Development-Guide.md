@@ -38,7 +38,8 @@ Change your defualt python version
 pyenv global 3.10.3
 ```
 
-## Virtual Environment 
+## Virtual Environment
+ 
 First, install a pyenv plugin called ```pyenv-virtualenv```, [found here](https://github.com/pyenv/pyenv-virtualenv)
 
 
