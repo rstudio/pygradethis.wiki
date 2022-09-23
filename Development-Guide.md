@@ -138,6 +138,16 @@ print(
 # {'message': "That's a first-class answer! You wrote the add!", 'correct': True, 'type': 'success', 'location': 'append'}
 ```
 
+## Default Reticulate
+
+In your `~/.Renviron`
+
+put in this line:
+
+```
+RETICULATE_PYTHON=~/.pyenv/versions/pygradethis/bin/python
+```
+
 ## Debugging in VSCode
 
 To debug issues with `pygradethis`, write a simple Python script like the one above, and add breakpoints to it using the VSCode [Python debugger](https://code.visualstudio.com/docs/python/debugging).
